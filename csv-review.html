@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lead routing CSV review | Pranay Mishra</title>
+<meta name="description" content="Send one anonymized lead CSV and get a routing exception report: leads held, unassigned by region, or past their response time. Optional paid setup.">
+<link rel="canonical" href="https://pranaym20.github.io/csv-review.html">
+<meta name="theme-color" content="#09080C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309080C'/%3E%3Ctext x='32' y='44' font-family='Arial Black,sans-serif' font-size='34' font-weight='900' text-anchor='middle' fill='%23D97706'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09080C;--s1:#0E0C09;--s2:#131009;--line:rgba(250,248,244,.09);
+  --amber:#D97706;--amber-hi:#F59E0B;--amber-dim:#92400E;--pale:#FDE68A;
+  --text:#FAF8F4;--muted:#C8BEB0;--faint:#8A8176;
+  --display:'Bricolage Grotesque',Georgia,serif;--body:'Geist',ui-sans-serif,system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:24px}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.02;margin:14px 0 18px}
+.lede{color:var(--muted);max-width:620px;font-size:19px}
+section{padding-block:112px}
+
+/* progress + nav */
+#progress{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:linear-gradient(90deg,var(--amber),var(--amber-hi));z-index:50}
+nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:rgba(9,8,12,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 20px var(--display);text-decoration:none;letter-spacing:-.02em}
+.logo b{color:var(--amber)}
+.navlinks{display:flex;gap:28px;align-items:center;font-size:15px;color:var(--muted)}
+.navlinks a{text-decoration:none;transition:color .2s}.navlinks a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;background:var(--amber);color:#09080C;font-weight:600;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--amber-hi)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--amber);background:transparent}
+.btn.small{padding:9px 16px;font-size:14px}
+
+section{padding-block:48px 0}
+h1{font-size:clamp(40px,7vw,72px);line-height:1;margin:14px 0 22px}
+h2{font-size:clamp(28px,4vw,40px)}
+.page{max-width:820px;padding-block:72px 56px}
+li{margin:6px 0;color:var(--muted)}
+li strong{color:var(--text)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--s1)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);color:var(--muted)}
+th{color:var(--text)}
+tr:last-child td{border-bottom:0}
+.note{color:var(--faint);font-size:14px}
+p a{color:var(--pale)}
+footer{margin-top:72px;color:var(--faint);font-size:14px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="./">Pranay<b>.</b></a>
+    <div class="navlinks"><a class="btn small" href="https://cal.com/pranaymishra/ai-gtm">Book a call</a></div>
+  </div>
+</nav>
+
+<main class="wrap page">
+  <div class="eyebrow">CSV routing review</div>
+  <h1>Which leads is your routing missing?</h1>
+  <p class="lede">Send one anonymized lead export. I run it through your routing rules and return a report of every lead that was held, plus your tier A and B leads that had no region or passed their response time untouched.</p>
+  <p><a class="btn" href="https://cal.com/pranaymishra/ai-gtm">Book a 15-minute call →</a></p>
+  <p class="note">The call is free. The review is a paid, fixed-price service, and you get the price before you send any data.</p>
+
+  <section>
+    <h2>Sample report</h2>
+    <p>Made-up data, 12 leads: <strong>8 need attention.</strong> Three of the rows:</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Sample exception rows">
+      <table>
+        <tr><th>Lead</th><th>Exception</th><th>Detail</th></tr>
+        <tr><td>lead11</td><td>Held, not routed</td><td>missing: company match</td></tr>
+        <tr><td>lead09</td><td>No region</td><td>tier A, sent to revops-review</td></tr>
+        <tr><td>lead05</td><td>Past SLA, no touch</td><td>waited 33.0h, SLA 1h</td></tr>
+      </table>
+    </div>
+    <p><a href="https://github.com/pranaym20/revops-agent-kit/blob/main/offer/sample/exception-report.md">Read the full sample report</a></p>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>Call.</strong> We agree the price, the delivery date and how you will share the files.</li>
+      <li><strong>Anonymize.</strong> Swap names, email addresses and company domains for placeholders. A short checklist shows how.</li>
+      <li><strong>Send two files.</strong> Leads, and the industry, size and country of their companies, plus your tiers, owners and response times.</li>
+      <li><strong>Get the report.</strong> We go through it together and you decide what to fix.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Optional paid setup</h2>
+    <p>I set up the open-source <a href="https://github.com/pranaym20/revops-agent-kit">revops-agent-kit</a> with your rules so your team can rerun the report on any export.</p>
+  </section>
+
+  <section>
+    <h2>What this does not cover</h2>
+    <p>No CRM access and no changes to your CRM. No data cleanup, enrichment or deduplication. The report does not measure how late a lead that was eventually touched got its first touch. <a href="https://github.com/pranaym20/revops-agent-kit/blob/main/offer/scope.md">Full scope</a></p>
+  </section>
+
+  <section>
+    <p><a class="btn" href="https://cal.com/pranaymishra/ai-gtm">Book a 15-minute call →</a></p>
+  </section>
+
+  <footer>© 2026 Pranay Mishra</footer>
+</main>
+</body>
+</html>
